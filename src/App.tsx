@@ -54,9 +54,9 @@ import RobotDetail from "./pages/RobotDetail";
 import NotFound from "./pages/NotFound";
 
 // Imports with consistent casing
-import Build from "@/components/build";
+import Build from "@/components/Build";
 import Collaborate from "@/components/Collaborate"; // 'C' ko 'c' karke dekhiye agar error aaye
-import Compete from "@/components/compete"; 
+import Compete from "@/components/Compete";
 
 const queryClient = new QueryClient();
 
