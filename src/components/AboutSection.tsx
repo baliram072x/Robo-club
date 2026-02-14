@@ -67,7 +67,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom"; // Link yahan import hona chahiye
 import cardBuild from "@/assets/Bot1.jpeg";
-import cardTeam from "@/assets/card-team.jpg";
+import cardTeam from "@/assets/card-team.jpeg";
 import cardCompete from "@/assets/Bot3.jpeg";
 
 const cards = [

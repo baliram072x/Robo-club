@@ -1,15 +1,15 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import robotLinebot from "@/assets/robot-linebot.jpg";
-import robotBattlebot from "@/assets/robot-battlebot.jpg";
-import robotWalker from "@/assets/robot-walker.jpg";
-import robotDrone from "@/assets/robot-drone.jpg";
+import robotLinebot from "@/assets/Bot6.jpeg";
+import robotBattlebot from "@/assets/Bot2.jpeg";
+import robotWalker from "@/assets/Bot4.jpeg";
+import robotDrone from "@/assets/Bot7.jpeg";
 
 const robots = [
-  { image: robotLinebot, name: "PHANTOM", slug: "phantom", tagline: "AUTONOMOUS NAVIGATION", description: "Line-following precision bot" },
-  { image: robotBattlebot, name: "INFERNO", slug: "inferno", tagline: "COMBAT READY", description: "15kg battle robot champion" },
-  { image: robotWalker, name: "ARACHNID", slug: "arachnid", tagline: "BIO-INSPIRED DESIGN", description: "Quadruped walking robot" },
-  { image: robotDrone, name: "SKYFIRE", slug: "skyfire", tagline: "AERIAL DOMINANCE", description: "Autonomous drone system" },
+  { image: robotLinebot, name: "Line Follower", slug: "phantom", tagline: "AUTONOMOUS NAVIGATION", description: "Line-following precision bot" },
+  { image: robotBattlebot, name: "ROVER", slug: "inferno", tagline: "COMBAT READY", description: "15kg battle robot champion" },
+  { image: robotWalker, name: "BALIRAM", slug: "arachnid", tagline: "BIO-INSPIRED DESIGN", description: "Quadruped walking robot" },
+  { image: robotDrone, name: "RATHOD", slug: "skyfire", tagline: "AERIAL DOMINANCE", description: "Autonomous drone system" },
 ];
 
 const RobotsSection = () => {
